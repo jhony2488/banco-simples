@@ -221,3 +221,5 @@ while True:
     elif opcao == '7':
         print("Saindo do sistema.")
         break
+
+print("Programa encerrado.")
